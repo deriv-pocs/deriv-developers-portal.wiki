@@ -1,3 +1,5 @@
+ Presentation about Statecharts and Finite State Machines in UI development, written in Org-mode markdown:
+
 * Content:
 [[#finite-state-machines][Finite State Machines]]
 
@@ -11,3 +13,7 @@
 
 * Finite State Machines 
 Finitie state Machines(FSMs) are the easiest way to model state based behavior.
+
+A state machine consists of a set of states, some of which may be active at any time. The active states are called the "current state" or "current state set". An event or condition can change the active states.
+
+To model a state machine, we just need a set of states
