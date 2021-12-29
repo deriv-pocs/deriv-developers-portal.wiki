@@ -1,0 +1,13 @@
+* Content:
+[[#finite-state-machines][Finite State Machines]]
+
+[[#statecharts][Statecharts]]
+
+[[#finite-state-machines-and-statecharts-in-ui-development][Finite State Machines and statecharts in UI development]]
+
+[[#conclusion][Conclusion]]
+
+[[#references][References]]
+
+* Finite State Machines 
+Finitie state Machines(FSMs) are the easiest way to model state based behavior.
