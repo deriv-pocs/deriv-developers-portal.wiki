@@ -35,3 +35,4 @@ By using a statechart, we can define the behavior of the UI components in a UI a
 Statecharts are a visual model of how the UI component should behave and it's a good way to model the behavior of the UI component.
 
 * References
+[[https://statecharts.dev/][statecharts.dev]]
