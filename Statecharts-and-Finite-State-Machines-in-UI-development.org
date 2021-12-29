@@ -1,5 +1,3 @@
- Presentation about Statecharts and Finite State Machines in UI development, written in Org-mode markdown:
-
 * Content:
 [[#finite-state-machines][Finite State Machines]]
 
