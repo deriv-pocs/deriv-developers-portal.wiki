@@ -12,6 +12,8 @@
 * Finite State Machines [[#content][ ⬆️ ]]
 Finitie state Machines(FSMs) are the easiest way to model state based behavior.
 
+[[https://user-images.githubusercontent.com/11357486/147692801-f7e3ad6f-4979-468e-a0ef-ad1430002c20.png]]
+
 A state machine consists of a set of states, some of which may be active at any time. The active states are called the "current state" or. An "event" can change the active states.
 
 To model a state machine, we just need a set of states, each with an unique name and a set of possible events or conditions.
@@ -19,6 +21,8 @@ To model a state machine, we just need a set of states, each with an unique name
 * Statecharts [[#content][ ⬆️ ]]
 
 A statechart is a graphical representation of the state machine, in which a state can have an input and output ports and an event can trigger an action.
+
+[[https://user-images.githubusercontent.com/11357486/147693082-b2eb0543-0a3a-4351-a9d0-9629c348f856.png]]
 
 Statecharts are a mix between state machines and flowcharts.
 
