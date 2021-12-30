@@ -9,7 +9,8 @@
 
 [[#resources][Resources]]
 
-* Finite State Machines [[#content][ ⬆️ ]]
+* Finite State Machines
+
 Finitie state Machines(FSMs) are the easiest way to model state based behavior.
 
 [[https://user-images.githubusercontent.com/11357486/147692801-f7e3ad6f-4979-468e-a0ef-ad1430002c20.png]]
@@ -18,7 +19,9 @@ A state machine consists of a set of states, some of which may be active at any 
 
 To model a state machine, we just need a set of states, each with an unique name and a set of possible events or conditions.
 
-* Statecharts [[#content][ ⬆️ ]]
+[[#content][ ⬆️ ]]
+
+* Statecharts
 
 A statechart is a graphical representation of the state machine, in which a state can have an input and output ports and an event can trigger an action.
 
@@ -27,6 +30,8 @@ A statechart is a graphical representation of the state machine, in which a stat
 Statecharts are a mix between state machines and flowcharts.
 
 Statecharts are a visual way to model state based behavior, like a state machine, but with the possibility to define transitions between states.
+
+[[#content][ ⬆️ ]]
 
 * Finite state machines and Statecharts in UI development [[#content][ ⬆️ ]]
 
@@ -37,11 +42,15 @@ Finite state machines and statecharts are a good way of modeling the behavior of
 
 By using a statechart, we can define the behavior of the UI components in a UI application. A statechart can be seen as a model of "how the UI component should behave".
 
-* Conclusion [[#content][ ⬆️ ]]
+[[#content][ ⬆️ ]]
+
+* Conclusion
 
 Statecharts are a visual model of how the UI component should behave and it's a good way to model the behavior of the UI component.
 
-* Resources [[#content][ ⬆️ ]]
+[[#content][ ⬆️ ]]
+
+* Resources
 [[https://statecharts.dev/][statecharts.dev]] More Statecharts Resources
 
 [[https://krausest.github.io/js-framework-benchmark/2021/table_chrome_96.0.4664.45.html]] Benchmarks
@@ -49,3 +58,5 @@ Statecharts are a visual model of how the UI component should behave and it's a 
 [[https://stately.ai/viz]] Xstate Visualizer
 
 [[https://marketplace.visualstudio.com/items?itemName=mattpocock.xstate-vscode]] Xstate Visualizer inside Vscode
+
+[[#content][ ⬆️ ]]
