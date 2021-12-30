@@ -41,7 +41,7 @@ By using a statechart, we can define the behavior of the UI components in a UI a
 
 Statecharts are a visual model of how the UI component should behave and it's a good way to model the behavior of the UI component.
 
-* Resources
+* Resources [[#content][ ⬆️ ]]
 [[https://statecharts.dev/][statecharts.dev]] More Statecharts Resources
 
 [[https://krausest.github.io/js-framework-benchmark/2021/table_chrome_96.0.4664.45.html]] Benchmarks
