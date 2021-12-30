@@ -45,3 +45,5 @@ Statecharts are a visual model of how the UI component should behave and it's a 
 [[https://statecharts.dev/][statecharts.dev]]
 
 [[https://krausest.github.io/js-framework-benchmark/2021/table_chrome_96.0.4664.45.html]]
+
+[[https://stately.ai/viz]] Xstate Visualizer
