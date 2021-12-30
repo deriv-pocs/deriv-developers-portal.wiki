@@ -33,7 +33,7 @@ Statecharts are a visual way to model state based behavior, like a state machine
 
 [[#content][ ⬆️ ]]
 
-* Finite state machines and Statecharts in UI development [[#content][ ⬆️ ]]
+* Finite state machines and Statecharts in UI development
 
 Finite state machines and statecharts are a good way of modeling the behavior of the UI components in a UI application. 
 
