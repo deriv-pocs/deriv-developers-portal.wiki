@@ -7,7 +7,7 @@
 
 [[#conclusion][Conclusion]]
 
-[[#references][References]]
+[[#resources][Resources]]
 
 * Finite State Machines [[#content][ ⬆️ ]]
 Finitie state Machines(FSMs) are the easiest way to model state based behavior.
