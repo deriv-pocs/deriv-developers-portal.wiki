@@ -66,3 +66,5 @@ Playwright - open-source free tool for automated testing
 Testim - automated UI test tool to make tests for the web
 
 Cypress - UI testing for modern browsers and Node.js applications
+
+Robotframework - open-source framework for acceptance testing
