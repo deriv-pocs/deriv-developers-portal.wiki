@@ -65,20 +65,8 @@ This presentation will cover the basic UI automation procedures, the tools used 
 
 * Resources:
 
-[[http://msdn.microsoft.com/en-us/library/aa231173.aspx]]
+Sharma, Monika, and Rigzin Angmo. "Web based automation testing and tools." International Journal of Computer Science and Information Technologies 5.1 (2014): 908-912.
 
-[[http://www.programgood.net/PermaLink,guid,a712b1d1-c9d8-4d7a-a6f0-7d99b1e02c2a.aspx]]
+Lakshmi, D. Rajya, and S. Suguna Mallika. "A review on web application testing and its current research directions." International Journal of Electrical and Computer Engineering 7.4 (2017): 2132.
 
-[[http://ramblingcookiemonster.wordpress.com/2010/07/06/automating-ui-tests-in-the-real-world/]]
-
-[[http://www.microsoft.com/en-us/download/details.aspx?id=27224]]
-
-[[http://msdn.microsoft.com/en-us/library/ms235331.aspx]]
-
-[[http://www.microsoft.com/en-us/download/details.aspx?id=40264]]
-
-[[http://blogs.msdn.com/b/windows-azure/archive/2011/02/08/automated-testing-windows-azure-apps.aspx]]
-
-[[http://msdn.microsoft.com/en-us/library/hh420563.aspx]]
-
-[[http://msdn.microsoft.com/en-us/library/ms178139.aspx]]
+Angmo, Rigzin, and Monika Sharma. "Performance evaluation of web based automation testing tools." 2014 5th International Conference-Confluence The Next Generation Information Technology Summit (Confluence). IEEE, 2014.
