@@ -43,28 +43,16 @@ This presentation will cover the basic UI automation procedures, the tools used 
 
 Automated UI test tools:
 
-1. Selenium
+1. Selenium - open-source project from the Selenium Project
 
-2. Puppeteer
+2. Puppeteer - Google open-source project
 
-3. Koa.js
+3. Koa.js - user-friendly Node.js framework for building web applications
 
-4. Playwright
+4. Playwright - open-source free tool for automated testing
 
-5. Testim.io
+5. Testim - automated UI test tool to make tests for the web
 
-6. Cypress.io
+6. Cypress - UI testing for modern browsers and Node.js applications
 
-Selenium - open-source project from the Selenium Project
-
-Puppeteer - Google open-source project
-
-Koa.js - user-friendly Node.js framework for building web applications
-
-Playwright - open-source free tool for automated testing
-
-Testim - automated UI test tool to make tests for the web
-
-Cypress - UI testing for modern browsers and Node.js applications
-
-Robotframework - open-source framework for acceptance testing
+7. Robotframework - open-source framework for acceptance testing
