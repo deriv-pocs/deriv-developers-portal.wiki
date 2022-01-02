@@ -1,2 +1,16 @@
+* Introduction
+
+Automated UI testing is a method of testing the UI of an application. It is a very popular practice in agile development. Its purpose is to increase the effectiveness and efficiency of testing by saving time and effort. Automated UI testing is also known as GUI testing.
+
+Automated UI testing is used as an alternative to manual UI testing and is always preferable to manual testing. Automated UI testing is also a good way to perform regression testing.
+
+Automated UI testing tools like Selenium are very useful for performing automated testing. It provides a runtime environment for automating web applications. Selenium tests can be written in any programming language that can run in the Java Virtual Machine. It also provides support for multiple browsers (Firefox, IE, Chrome and Safari) and operating systems (Windows, Linux and Mac OS X).
+
+Automated testing of UI has many advantages. It is useful to test the application in a repeatable way. A large number of tests can be run and used for regression testing. Automated UI testing is much faster than manual testing. You can easily see the differences in the output of the application. Maintaining the tests is easy.
+
+Automated UI testing is not without its drawbacks. In some cases, it is difficult to automate UI tests. UI tests can be buggy. It is difficult to automate the tests using Selenium.
+
+This presentation will cover the basic UI automation procedures, the tools used for automated testing, and the advantages and disadvantages of automated UI testing.
+
 * Testim.io
 * Robot automation
