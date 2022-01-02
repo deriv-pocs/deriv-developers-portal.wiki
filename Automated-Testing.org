@@ -10,6 +10,35 @@ Automated testing of UI has many advantages. It is useful to test the applicatio
 
 Automated UI testing is not without its drawbacks. In some cases, it is difficult to automate UI tests. UI tests can be buggy. It is difficult to automate the tests using Selenium.
 
+* Automated UI Test Procedures
+
+The following steps should be followed to perform automated UI testing:
+
+1. Define the UI Test case
+
+The first step is to define the UI test cases. The UI test cases are written in the form of a test script. Each test case includes a test description, test steps, expected results, and actual results.
+
+2. Recording of test steps
+
+The test steps are recorded. The tests are recorded using a recording tool. The recorded test steps are then used to run the test case.
+
+3. Identification of UI test tools
+
+The test steps are then converted into a test script using a test tool. The test tool is used to record and play the test steps.
+
+4. Execution of automated UI tests
+
+The automated UI tests are then executed. The automated UI tests are executed on a testing machine. The automated UI tests should be executed on the same machine where the application under test is being executed.
+
+5. Test result analysis
+
+The test results are analyzed after the execution of the test. The test results are analyzed for defects, exceptions, and failures. The test results are also analyzed for performance and stability.
+
+6. Post-test activities
+
+All the defects identified in the test results are corrected. The defects are corrected manually.
+
+
 This presentation will cover the basic UI automation procedures, the tools used for automated testing, and the advantages and disadvantages of automated UI testing.
 
 * Testim.io
