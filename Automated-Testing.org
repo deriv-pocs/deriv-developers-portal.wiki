@@ -41,7 +41,7 @@ All the defects identified in the test results are corrected. The defects are co
 
 This presentation will cover the basic UI automation procedures, the tools used for automated testing, and the advantages and disadvantages of automated UI testing.
 
-Automated UI test tools:
+* Automated UI test tools:
 
 1. Selenium - open-source project from the Selenium Project
 
