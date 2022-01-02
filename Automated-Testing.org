@@ -42,7 +42,7 @@ The test results are analyzed after the test has been run. The test results are 
 
 Any deficiencies identified in the test results are corrected. The deficiencies are corrected manually.
 
-* Automated UI testing tools:
+* Automated UI testing tools
 
 1. selenium - Selenium Project Open Source Project.
 
@@ -58,7 +58,7 @@ Any deficiencies identified in the test results are corrected. The deficiencies 
 
 7. robotframework - open source framework for acceptance testing
 
-* Resources:
+* Resources
 
 Sharma, Monika, and Rigzin Angmo. "Web based automation testing and tools." International Journal of Computer Science and Information Technologies 5.1 (2014): 908-912.
 
