@@ -41,5 +41,28 @@ All the defects identified in the test results are corrected. The defects are co
 
 This presentation will cover the basic UI automation procedures, the tools used for automated testing, and the advantages and disadvantages of automated UI testing.
 
-* Testim.io
-* Robot automation
+Automated UI test tools:
+
+1. Selenium
+
+2. Puppeteer
+
+3. Koa.js
+
+4. Playwright
+
+5. Testim.io
+
+6. Cypress.io
+
+Selenium - open-source project from the Selenium Project
+
+Puppeteer - Google open-source project
+
+Koa.js - user-friendly Node.js framework for building web applications
+
+Playwright - open-source free tool for automated testing
+
+Testim - automated UI test tool to make tests for the web
+
+Cypress - UI testing for modern browsers and Node.js applications
