@@ -1,67 +1,62 @@
+* Summary:
+
+Automated UI tests are the best way to quickly and efficiently run tests against UI to ensure functionality. If a test fails, the developer can determine if it is a UI or code issue. UI Testing does not have to be time consuming. It is recommended to run the automated tests as part of the build process.
+
 * Introduction
 
-Automated UI testing is a method of testing the UI of an application. It is a very popular practice in agile development. Its purpose is to increase the effectiveness and efficiency of testing by saving time and effort. Automated UI testing is also known as GUI testing.
+Automated UI testing is a method for testing the UI of an application. It is a very popular practice in agile development. Its purpose is to increase the effectiveness and efficiency of testing by saving time and effort. Automated UI testing is also known as GUI testing.
 
 Automated UI testing is used as an alternative to manual UI testing and is always preferable to manual testing. Automated UI testing is also a good way to perform regression testing.
 
 Automated UI testing tools like Selenium are very useful for performing automated testing. It provides a runtime environment for automating web applications. Selenium tests can be written in any programming language that can run in the Java Virtual Machine. It also provides support for multiple browsers (Firefox, IE, Chrome and Safari) and operating systems (Windows, Linux and Mac OS X).
 
-Automated testing of UI has many advantages. It is useful to test the application in a repeatable way. A large number of tests can be run and used for regression testing. Automated UI testing is much faster than manual testing. You can easily see the differences in the output of the application. Maintaining the tests is easy.
+Automated testing of UI has many advantages. It is useful for testing the application in a repeatable manner. A large number of tests can be run and used for regression testing. Automated UI testing is much faster than manual testing. You can easily see the differences in the output of the application. Maintenance of the tests is easy.
 
-Automated UI testing is not without its drawbacks. In some cases, it is difficult to automate UI tests. UI tests can be buggy. It is difficult to automate the tests using Selenium.
+Automated UI testing is not without its drawbacks. In some cases, it is difficult to automate UI tests. UI tests can be buggy.
 
-* Summary:
+* Automated UI Testing Procedures
 
-UI testing is valuable to the quality of your software. Automated UI testing is the best way to quickly and efficiently run tests against the UI to ensure functionality. Use automated UI testing to automate manual tests and integration testing into the build. If a test fails, the developer can then determine if it is a UI or a code issue.
+The following steps should be followed to run automated UI tests:
 
-UI testing does not have to be time consuming. You can develop your automation using the same tools you use to develop your application. As a best practice, your automated tests should be run as part of your build process.
+1. define the UI test case
 
-* Automated UI Test Procedures
+The first step is to define the UI test cases. The UI test cases are written in the form of a test script. Each test case contains a test description, test steps, expected results and actual results.
 
-The following steps should be followed to perform automated UI testing:
+2. recording the test steps
 
-1. Define the UI Test case
+The test steps are recorded. The tests are recorded using a recording tool. The recorded test steps are then used to execute the test case.
 
-The first step is to define the UI test cases. The UI test cases are written in the form of a test script. Each test case includes a test description, test steps, expected results, and actual results.
+3. identification of UI test tools
 
-2. Recording of test steps
+The test steps are then converted into a test script using a test tool. The test tool is used to record and playback the test steps.
 
-The test steps are recorded. The tests are recorded using a recording tool. The recorded test steps are then used to run the test case.
+4. execution of automated UI tests
 
-3. Identification of UI test tools
+The automated UI tests are then executed. The automated UI tests are run on a test computer. The automated UI tests should be run on the same machine as the application under test.
 
-The test steps are then converted into a test script using a test tool. The test tool is used to record and play the test steps.
+5. analysis of the test results
 
-4. Execution of automated UI tests
+The test results are analyzed after the test has been run. The test results are examined for defects, exceptions, and errors. The test results are also analyzed for performance and stability.
 
-The automated UI tests are then executed. The automated UI tests are executed on a testing machine. The automated UI tests should be executed on the same machine where the application under test is being executed.
+6. activities after the test
 
-5. Test result analysis
+Any deficiencies identified in the test results are corrected. The deficiencies are corrected manually.
 
-The test results are analyzed after the execution of the test. The test results are analyzed for defects, exceptions, and failures. The test results are also analyzed for performance and stability.
+* Automated UI testing tools:
 
-6. Post-test activities
+1. selenium - Selenium Project Open Source Project.
 
-All the defects identified in the test results are corrected. The defects are corrected manually.
+2. puppeteer - Google Open Source Project.
 
+3. koa.js - User-friendly Node.js framework for building web applications.
 
-This presentation will cover the basic UI automation procedures, the tools used for automated testing, and the advantages and disadvantages of automated UI testing.
+4. playwright - free open source tool for automated testing.
 
-* Automated UI test tools:
+5. testim - automated UI test tool for creating tests for the web
 
-1. Selenium - open-source project from the Selenium Project
+6. cypress - UI tests for modern browsers and Node.js applications
 
-2. Puppeteer - Google open-source project
-
-3. Koa.js - user-friendly Node.js framework for building web applications
-
-4. Playwright - open-source free tool for automated testing
-
-5. Testim - automated UI test tool to make tests for the web
-
-6. Cypress - UI testing for modern browsers and Node.js applications
-
-7. Robotframework - open-source framework for acceptance testing
+7. robotframework - open source framework for acceptance testing
 
 * Resources:
 
