@@ -10,6 +10,33 @@ Automated testing of UI has many advantages. It is useful to test the applicatio
 
 Automated UI testing is not without its drawbacks. In some cases, it is difficult to automate UI tests. UI tests can be buggy. It is difficult to automate the tests using Selenium.
 
+Summary:
+
+UI testing is valuable to the quality of your software. Automated UI testing is the best way to quickly and efficiently run tests against the UI to ensure functionality. Use automated UI testing to automate manual tests and integration testing into the build. If a test fails, the developer can then determine if it is a UI or a code issue.
+
+UI testing does not have to be time consuming. You can develop your automation using the same tools you use to develop your application. As a best practice, your automated tests should be run as part of your build process.
+
+Resources:
+
+[[http://msdn.microsoft.com/en-us/library/aa231173.aspx]]
+
+[[http://www.programgood.net/PermaLink,guid,a712b1d1-c9d8-4d7a-a6f0-7d99b1e02c2a.aspx]]
+
+[[http://ramblingcookiemonster.wordpress.com/2010/07/06/automating-ui-tests-in-the-real-world/]]
+
+[[http://www.microsoft.com/en-us/download/details.aspx?id=27224]]
+
+[[http://msdn.microsoft.com/en-us/library/ms235331.aspx]]
+
+[[http://www.microsoft.com/en-us/download/details.aspx?id=40264]]
+
+[[http://blogs.msdn.com/b/windows-azure/archive/2011/02/08/automated-testing-windows-azure-apps.aspx]]
+
+[[http://msdn.microsoft.com/en-us/library/hh420563.aspx]]
+
+[[http://msdn.microsoft.com/en-us/library/ms178139.aspx]]
+
+
 * Automated UI Test Procedures
 
 The following steps should be followed to perform automated UI testing:
