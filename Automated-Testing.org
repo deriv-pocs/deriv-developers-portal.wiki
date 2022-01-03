@@ -18,27 +18,27 @@ Automated UI testing is not without its drawbacks. In some cases, it is difficul
 
 The following steps should be followed to run automated UI tests:
 
-1. define the UI test case
+**  define the UI test case
 
 The first step is to define the UI test cases. The UI test cases are written in the form of a test script. Each test case contains a test description, test steps, expected results and actual results.
 
-2. recording the test steps
+** recording the test steps
 
 The test steps are recorded. The tests are recorded using a recording tool. The recorded test steps are then used to execute the test case.
 
-3. identification of UI test tools
+** identification of UI test tools
 
 The test steps are then converted into a test script using a test tool. The test tool is used to record and playback the test steps.
 
-4. execution of automated UI tests
+** execution of automated UI tests
 
 The automated UI tests are then executed. The automated UI tests are run on a test computer. The automated UI tests should be run on the same machine as the application under test.
 
-5. analysis of the test results
+** analysis of the test results
 
 The test results are analyzed after the test has been run. The test results are examined for defects, exceptions, and errors. The test results are also analyzed for performance and stability.
 
-6. activities after the test
+** activities after the test
 
 Any deficiencies identified in the test results are corrected. The deficiencies are corrected manually.
 
