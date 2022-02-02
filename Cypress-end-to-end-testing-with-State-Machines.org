@@ -1,0 +1,13 @@
+* Cypress end to end testing with State Machines
+
+** What are state machines?
+
+** What is Cypress?
+
+** Why combine them?
+
+** Dependencies you need
+
+** Your testing machine skeleton
+
+** Quick testing demo
