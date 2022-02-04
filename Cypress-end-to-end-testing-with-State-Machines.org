@@ -10,13 +10,13 @@ Here is a very simple example of a state machine that shows a structure on how t
 
 
 
-** What is Cypress?
+*** What is Cypress?
 
-** Why combine them?
+*** Why combine them?
 
-** Dependencies you need
+** How its setup
 
-** The setup
+*** Dependencies you need
 
 *** Testing machine skeleton
 
