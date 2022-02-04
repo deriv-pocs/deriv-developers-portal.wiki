@@ -1,6 +1,14 @@
 * Cypress end to end testing with State Machines
 
-** What are state machines?
+** Introduction
+
+*** What are state machines in javascript?
+
+A state machine in javascript is a structure in which you are able you define events that flow into a state. Each state. A simple way to get an idea of what a state machine is like, is that you can think of it as a dynamic flow chart. 
+
+Here is a very simple example of a state machine that shows a structure on how to open and close a form. As you can see, the visualisation already resembles that of a flow chart.
+
+
 
 ** What is Cypress?
 
