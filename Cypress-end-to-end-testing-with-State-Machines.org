@@ -8,6 +8,8 @@
 
 ** Dependencies you need
 
-** Your testing machine skeleton
+** The setup
+
+*** Testing machine skeleton
 
 ** Quick testing demo
